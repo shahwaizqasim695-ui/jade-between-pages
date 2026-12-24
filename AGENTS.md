@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep the author’s editable content and unconfirmed purchase, biography, social, and welfare details in `src/lib/site-content.ts` so no personal facts need to be fabricated.
+- The editorial website is a single-page React experience with section anchors; contact writes use a validated server function and private Lovable Cloud storage to protect enquiries.
